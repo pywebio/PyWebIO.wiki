@@ -1,4 +1,4 @@
-[中文版](%5B中文%5D-Why-PyWebIO%3F)
+[[中文版]](%5B中文%5D-Why-PyWebIO%3F)
 ## Difficulties in migrating scripts to the Web
 
 When you are writing some toy programs, you may encounter such a dilemma: a function can be quickly implemented through a script (terminal program), but for the convenience of use, you want to make it be a Web application.
