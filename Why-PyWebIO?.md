@@ -39,7 +39,7 @@ save(stuid, name, academy, address, covid_test_res)
 ```
 注：以上代码省略了用户数据校验的逻辑
 
-如果要将上述流程实现为Web服务，需要分别编写前端页面和后端接口。
+如果要将上述流程实现为Web应用，需要分别编写前端页面和后端接口。
 
 前端需要3个页面，一个是基本信息的提交表单页(`basic_info.html`)，一个是核酸检测提交页面(`covid_test.html`)，最后一个是入学安排信息展示页面(`schedule_info.html`)。
 
@@ -87,7 +87,7 @@ if __name__ == '__main__':
 
 ## PyWebIO的解决方案 <a name="pywebio-solution"></a>
 
-使用PyWebIO可以快速将脚本转换成Web服务，只需要将脚本中的输入输出函数替换成PyWebIO提供的输入输出函数，就可以将脚本中的交互由终端转换为浏览器上:
+使用PyWebIO可以快速将脚本转换成Web应用，只需要将脚本中的输入输出函数替换成PyWebIO提供的输入输出函数，就可以将脚本中的交互由终端转换为浏览器上:
 
 ```python
 from pywebio.input import input, file_upload, input_group
@@ -117,7 +117,7 @@ save(stu_info, covid_test_res)
         <img src="https://user-images.githubusercontent.com/8682073/104808493-a2987e80-5821-11eb-962b-1da25c82d7bc.gif" alt="PyWebIO应用演示" width="420px"/>
 </p>
 
-而将更新后的脚本代码包装到一个函数中，并传入[`start_server()`](https://pywebio.readthedocs.io/zh_CN/latest/platform.html#pywebio.platform.tornado.start_server)中就可以将功能作为Web服务来提供了:
+而将更新后的脚本代码包装到一个函数中，并传入[`start_server()`](https://pywebio.readthedocs.io/zh_CN/latest/platform.html#pywebio.platform.tornado.start_server)中就可以将功能作为Web应用来提供了:
 
 ```python
 from pywebio.input import input, file_upload, input_group
@@ -145,7 +145,7 @@ def main():
 start_server(main, port=80)
 ```
 
-使用PyWebIO编写Web服务不存在上文描述的几种问题，因为从代码编写逻辑上看，PyWebIO应用还是延续了控制台程序的编写方式，只是应用的交互媒介则由终端变成了浏览器。
+使用PyWebIO编写Web应用不存在上文描述的几种问题，因为从代码编写逻辑上看，PyWebIO应用还是延续了控制台程序的编写方式，只是应用的交互媒介则由终端变成了浏览器。
 
 也因为如此，比起终端程序，PyWebIO可以输出更多样的内容(比如图片、图表等)，因此PyWebIO非常适合快速构建基于输入输出进行交互的Web应用(或基于浏览器的本地GUI应用)。另一方面，相比于在本地运行脚本，通过Web访问服务也免去了安装依赖的麻烦，所以PyWebIO也很适合写一些在线小工具。
 
