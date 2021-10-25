@@ -1,6 +1,6 @@
 # Why PyWebIO?
 
-这篇文章是写给有Web开发经验的开发者， 在一个具体的场景下介绍了传统Web开发的缺点以及PyWebIO的优势， 如果您没有Web开发的经验，可以忽略本文中与Web开发相关的部分。
+这篇文章是写给有Web开发经验的开发者， 在一个具体的场景下介绍了传统Web开发的缺点以及PyWebIO的优势。如果您没有Web开发的经验，可以忽略本文中与Web开发相关的部分。
 
 ## 脚本→Web之难
 
@@ -19,7 +19,7 @@
 
 ## An example
 
-我们现在需要实现一个答题闯关游戏，游戏规则是：每次随机出题，答对当前题才能进行下一题, 当用户答错一题时游戏结束，然后系统显示用户累计答对的题目数量。
+我们现在需要实现一个答题闯关游戏，游戏规则是：每次随机出题，答对当前题才能进行下一题，当用户答错一题时游戏结束，然后系统显示用户累计答对的题目数量。
 
 题目数据以以下格式提供：
 
@@ -68,7 +68,7 @@ else:
 
 具体来说，你需要分别编写html页面和后端接口。 一共需要2个html页面，一个用来展示问题和选项(`question.html`)，一个用来展示游戏结束之后的提示内容。
 
-后端需要编写2个接口，用于接收用户提交的回答和展示下一题。接口的Flask实现如下所示：
+后端需要编写2个接口，用于展示问题和接收用户提交的回答。接口的Flask实现如下所示：
 
 ```python
 from flask import Flask, request, session, render_template
@@ -76,10 +76,7 @@ from random import shuffle
 
 app = Flask(__name__)
 
-questions = [
-    {'question': 'Life is short, you need what?', 'options': ['Python', 'Java', 'PHP'], 'answer': 0}
-    for i in range(4)
-]
+questions = [...]
 
 @app.route('/')
 def index():
@@ -225,8 +222,4 @@ PyWebIO版本的代码和终端版本一样简洁，同时又允许多人访问�
 
 同时使用PyWebIO编写Web服务不存在上文描述的几种问题，因为从代码编写逻辑上看，PyWebIO应用还是延续了控制台程序的编写方式， 只是应用的交互媒介则由终端变成了浏览器，
 也因为如此，比起终端程序，PyWebIO可以输出更多样的内容(比如图片、图表等)， 因此PyWebIO非常适合快速构建交互式的Web应用。
-
- 
- 
-
 
