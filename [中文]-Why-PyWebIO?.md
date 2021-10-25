@@ -57,7 +57,8 @@ else:
 
 可以看到，代码非常的简洁！只不过应用的UI也非常简陋：
 
-> todo
+![Console app](https://user-images.githubusercontent.com/8682073/138623932-e317416a-e8df-44d6-a3a5-b74e43779d5a.gif)
+
 
 同时，这个应用也无法被本机以外的其他人使用，为了解决这一问题，我们就需要Web应用了。
 
@@ -123,10 +124,10 @@ if __name__ == '__main__':
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Question-{{cnt}}</title>
+    <title>Question-{{cnt+1}}</title>
 </head>
 <body>
-<b>Question-{{cnt}}:</b><i>{{ question }}</i><br>
+<b>Question-{{cnt+1}}:</b><i>{{ question }}</i><br>
 <b>Options:</b><br>
 <form action="/submit_answer" method="post">
     {% for opt in options %}
@@ -179,6 +180,9 @@ def submit_answer():
 
 在我们非常小心地编写了四倍于终端程序的代码量后，终于得到了Web版本的答题游戏：
 
+![Flask app](https://user-images.githubusercontent.com/8682073/138623935-7e6b3390-2759-44c6-940a-b362b37694de.gif)
+
+
 只不过这个界面依然不敢恭维，别担心，我们还可以通过编写CSS样式来美化界面，不过在开始之前我得先评估一下我的发量还支持我写多少CSS(逃)。
 
 到目前，我们已经看到了同样的逻辑在终端程序和Web程序中实现的巨大差异，这时候在回头去看开头"脚本→Web 之难"小节应该就比较容易理解其中的内容了吧。
@@ -216,6 +220,8 @@ if __name__ == '__main__':
 ```
 
 PyWebIO版本的代码和终端版本一样简洁，同时又允许多人访问，其用户界面也比Flask版本更友好(更不用说和终端版本相比了)：
+
+![pywebio app](https://user-images.githubusercontent.com/8682073/138623929-2a5e4fb9-13f6-4c4e-ac12-9641a47ab9ea.gif)
 
 同时使用PyWebIO编写Web服务不存在上文描述的几种问题，因为从代码编写逻辑上看，PyWebIO应用还是延续了控制台程序的编写方式， 只是应用的交互媒介则由终端变成了浏览器，
 也因为如此，比起终端程序，PyWebIO可以输出更多样的内容(比如图片、图表等)， 因此PyWebIO非常适合快速构建交互式的Web应用。
