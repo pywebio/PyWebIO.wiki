@@ -48,7 +48,7 @@ questions = [
 
 Next, we start to implement the game as a terminal program, a web application, and a PyWebIO application, respectively.
 
-### 终端程序
+### Terminal program
 
 如果使用控制台程序实现这个流程，代码逻辑可以非常清晰。 以下是Python实现:
 
@@ -81,7 +81,7 @@ As you can see, the code is very clear. However, the UI of the application is al
 Besides, this application can not be used by others outside the local machine, 
 in order to solve this problem, we need the Web application.
 
-### Web应用
+### Web application
 
 If you want to implement this game as a web application, more work needs to be done. 
 
@@ -219,7 +219,7 @@ So far, we have seen the huge difference between the implementation of the same 
 However, do we have to suffer such a headache to build web applications? 
 The answer is no, because you now have a new option for building Web applications - PyWebIO.
 
-### PyWebIO的解决方案
+### PyWebIO's solution
 
 PyWebIO can quickly convert scripts into web app by replacing the input and output functions in the terminal 
 program version with the input and output functions provided by PyWebIO:
@@ -259,4 +259,3 @@ At the same time, when writing web services using PyWebIO, there are no problems
 because the code logic of PyWebIO is the same way of writing a console application.
 Furthermore, PyWebIO can output a wider variety of content (e.g., images, charts, etc.) than a terminal application, 
 making it ideal for quickly building interactive Web applications.
-
