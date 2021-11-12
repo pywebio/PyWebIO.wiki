@@ -50,8 +50,6 @@ Next, we start to implement the game as a terminal program, a web application, a
 
 ### Terminal program
 
-如果使用控制台程序实现这个流程，代码逻辑可以非常清晰。 以下是Python实现:
-
 When you write the game as a terminal program, the code can be very straightforward. 
 Here is the Python implementation:
 
@@ -72,7 +70,6 @@ else:
     print(f'Congratulations! You have passed all the {len(questions)} questions.')
 ```
 
-可以看到，代码非常的简洁！只不过应用的UI也非常简陋：
 As you can see, the code is very clear. However, the UI of the application is also very poor:
 
 ![Console app](https://user-images.githubusercontent.com/8682073/138623932-e317416a-e8df-44d6-a3a5-b74e43779d5a.gif)
