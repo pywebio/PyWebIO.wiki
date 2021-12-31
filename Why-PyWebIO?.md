@@ -1,25 +1,25 @@
 # Why PyWebIO?
 
-This article is written for developers with experience in web development and presents the disadvantages of traditional
+This article is written for developers with experience in web development, and it presents the disadvantages of traditional
 web development and the advantages of PyWebIO in a specific scenario. If you do not have experience in web development, 
 you can ignore the web development related parts of this article. 
 
 ## Difficulties in migrating scripts to the Web
 
-When you are writing some toy programs, you may encounter such a dilemma: a function can be quickly implemented through
+When you are building some toy programs or hobby projects, you may encounter such a dilemma: the IO interaction can be quickly implemented through
 a script (terminal program), but for the convenience of use, you want to make it be a Web application.
 
 There are several difficulties to migrate a terminal script to a Web application:
 
 1. Need to write additional front-end code to create web pages. <br/>
-   Generally, at least two pages should be written, one is the input form and the other is the result page. If the input
+   Basically, at least two pages should be written, one is the input form and the other is the result page. If the input
    in the original script cannot be integrated into a form (for example, some input items need to be determined based on
    the result of some input items), then more form pages need to be written.
 
 2. Due to the stateless of the HTTP protocol, you need to pass state between various pages by yourself, and additional
    code is needed to check the validation of the state. <br/>
    For example, in Web development, the session mechanism of back-end or the `<input type="hidden">` mechanism of
-   front-end are generally used to pass the state between pages.
+   front-end are generally used to pass the state between pages. You must take carefully to those states to avoid security vulnerability.
 
 3. Web application cannot achieve real-time output in a single HTTP request, which also increases the difficulty of
    converting script into Web service. <br/>
