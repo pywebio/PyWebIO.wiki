@@ -1,4 +1,3 @@
-# Document Translation Workflow
 
 This article is about the workflow that we currently use for document translation. 
 Developers who want to contribute other language translations can follow this workflow. 
