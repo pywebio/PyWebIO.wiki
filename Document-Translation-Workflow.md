@@ -10,7 +10,7 @@ We use Sphinx to build PyWebIO's document, which allows us to write document in 
 and generate document from code.
 
 We host our document with [readthedocs](https://readthedocs.org/projects/pywebio/). 
-When there a new push to github, the document will be re-built and updated. 
+When there is a new push to github, the document will be re-built and updated. 
 
 We use `sphinx-intl` tool to perform Sphinx translation flow. 
 You can get more information from [here](https://www.sphinx-doc.org/en/master/usage/advanced/intl.html#internationalization).
