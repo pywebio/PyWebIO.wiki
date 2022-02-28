@@ -100,9 +100,10 @@ you will see the translated documentation website.
 Submit the `*.po` files located in `PyWebIO/docs/locales/<lang>` in git and make pull request in github.
 
 ## Publish
-This is done by PyWebIO maintainers.
 
-TBD
+> This is done by PyWebIO maintainers.
+
+Follow https://docs.readthedocs.io/en/stable/localization.html#project-with-multiple-translations
 
 
 
