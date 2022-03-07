@@ -57,7 +57,8 @@ it's open source and cross-platform.
 
 After you install poedit, you can use it to open the po files and start to translate.
 
- 
+The document is write in reStructuredText (reST) , which is a plaintext markup language. You can find a brief introduction to reStructuredText (reST) concepts and syntax in [here](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html). When you translating, please take care of the reST notaions and keep them in translated text.
+
 > There is one thing to note, the source text contains some duplicate items, it seems the issue of gettext, but we haven't found a way to solve it. 
 > 
 > The duplicate items is shown as follows:
